@@ -6,7 +6,7 @@
 [![Release CI/CD](https://github.com/US-EPA-CAMD/easey-streaming-services/workflows/Release%20Branch%20Workflow/badge.svg)](https://github.com/US-EPA-CAMD/easey-streaming-services/actions)
 ![Issues](https://img.shields.io/github/issues/US-EPA-CAMD/easey-streaming-services)
 ![Forks](https://img.shields.io/github/forks/US-EPA-CAMD/easey-streaming-services)
-![Stars](https://img.shields.io/github/stars/US-EPA-CAMD/easey-streaming-services)
+![Stars](https://img.shields.io/github/stars/US-EPA-CAMD/easey-streaming-services)  
 [![Open in Visual Studio Code](https://open.vscode.dev/badges/open-in-vscode.svg)](https://open.vscode.dev/US-EPA-CAMD/easey-streaming-services)
 
 ## Description
